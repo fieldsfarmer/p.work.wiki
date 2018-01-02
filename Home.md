@@ -1,3 +1,3 @@
 Welcome to the p.work wiki!
 
-[pyspark](/pyspark)
+[pyspark](/fieldsfarmer/p.work/wiki/pyspark)
