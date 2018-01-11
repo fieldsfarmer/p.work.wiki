@@ -8,6 +8,5 @@ Then in the terminal run:
 ```
 /Users/kaiwei.wang/anaconda3/bin/python -m pip install pyspark
 ```
-Then back in the notebook, input `import pyspark`, it should work.
-
+Then back in the notebook, input `import pyspark`, it should work.`pyspark.__version__` return the version
 ---
